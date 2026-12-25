@@ -1,0 +1,13 @@
+#dc-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 40px; }
+#dc-filters button, #dc-more, .dc-button { border: 1px solid var(--accent-color); background: transparent; color: var(--heading-color); border-radius: 50px; padding: 8px 22px; }
+#dc-filters button.active, #dc-more:hover, .dc-button:hover { background: var(--accent-color); color: var(--contrast-color); }
+#dc-more { display: block; margin: 40px auto 0; }
+#dc-more[hidden] { display: none; }
+.dc-card { display: block; height: 100%; color: var(--default-color); }
+.dc-card h3 { font-size: 20px; margin: 6px 0; }
+.dc-shot { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; margin-bottom: 14px; }
+.dc-large { display: block; width: 100%; height: auto; border-radius: 8px; margin: 24px 0; }
+.dc-blank { display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; aspect-ratio: 16 / 10; font-size: 26px; font-weight: 700; background: var(--accent-color); color: var(--contrast-color); }
+.dc-tag { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-color); }
+#dc-detail { max-width: 900px; }
+#dc-detail .dc-button { display: inline-block; margin: 16px 12px 0 0; }
